@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lyrics</title>
+    <link rel="stylesheet" href="css/index.css?v=1740186907"/>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <script src="js/util.js?v=1740186907" defer></script>
+    <script src="js/songLyrics.js?v=1740186907" defer></script>
+</head>
+<body>
+    <div class="mainContainer">
+        <div class="info">
+            <p>
+                <span class="songAuthor"></span> - <span class="songName"></span>
+            </p>
+        </div>
+
+        <div class="lyrics">
+            <div class="lines"></div>
+        </div>
+        
+        <div class="audioControls">
+            <audio class="audio" controls controlsList="nodownload"></audio>
+        </div>
+
+        <div class="error"></div>
+
+        <div class="options">
+            <h2 class="expandText">> Options</h2>
+            <div class="content">
+                <label for="enableCensor">Censored Lyrics</label>
+                <label class="switch">
+                    <input type="checkbox" id="enableCensor">
+                    <span class="slider round"></span>
+                </label>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
